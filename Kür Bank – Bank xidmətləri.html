@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kür Bank – Bank xidmətləri</title>
+<meta name="claude:search" content="Kür Bank adlı uydurma bankın xidmət saytı. Səhifədə kredit kalkulyatoru, valyuta məzənnələri və çevirici, bank xidmətlərinin kartları, müraciət forması və suallar bölməsi var. Tünd mavi və kəhrəba rənglərdədir. Onlayn bank, bank saytı kimi də tanınır.">
+<style>
+:root{--ink:#12263a;--teal:#1f6f78;--amber:#e0a526;--paper:#f4f7f8;--card:#ffffff;--text:#1d2b36;--line:#d5dde2;--muted:#55656f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#0b1824;--teal:#5fb3bc;--paper:#101b25;--card:#182632;--text:#e6edf1;--line:#2c3f4d;--muted:#9fb1bc}}
+:root[data-theme="dark"]{--ink:#0b1824;--teal:#5fb3bc;--paper:#101b25;--card:#182632;--text:#e6edf1;--line:#2c3f4d;--muted:#9fb1bc}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:Arial,sans-serif;background:var(--paper);color:var(--text);line-height:1.6}
+h1,h2,h3{font-family:"Times New Roman",serif;line-height:1.2;margin:0 0 12px}
+header{background:var(--ink);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav{max-width:1100px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:"Times New Roman",serif;font-size:26px;font-weight:bold;color:#fff;text-decoration:none}
+.logo span{color:var(--amber)}
+.menu{display:flex;flex-wrap:wrap;gap:20px}
+.menu a{color:#dbe6ec;text-decoration:none}
+.menu a:hover{color:var(--amber);text-decoration:underline}
+a:focus,button:focus,input:focus,select:focus,summary:focus{outline:2px solid var(--amber);outline-offset:2px}
+.hero{background:var(--ink);color:#fff;padding:50px 20px 70px}
+.hero-in{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:46px}
+.hero p{color:#c9d7df;max-width:46ch}
+.btn{display:inline-block;background:var(--amber);color:#12263a;padding:12px 22px;border:none;border-radius:4px;font-weight:bold;text-decoration:none;cursor:pointer;font-size:16px;transition:transform 0.2s}
+.btn:hover{transform:translateY(-2px)}
+.calc{background:var(--card);color:var(--text);padding:26px;border-radius:8px;border:1px solid var(--line)}
+.calc h2{font-size:24px}
+label{display:block;margin-bottom:5px;font-weight:bold;font-size:14px}
+input,select{width:100%;padding:10px;margin-bottom:14px;border:1px solid var(--line);border-radius:4px;font-size:16px;background:var(--paper);color:var(--text)}
+input:invalid{border-color:#c0392b}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.out{border-top:2px solid var(--amber);padding-top:12px}
+.out p{margin:4px 0;display:flex;justify-content:space-between}
+.big{font-family:"Times New Roman",serif;font-size:30px;color:var(--teal);font-weight:bold}
+section{max-width:1100px;margin:auto;padding:55px 20px}
+section>h2{font-size:32px}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:26px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);padding:24px;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:4px;transition:transform 0.3s}
+.card:hover{transform:translateY(-4px);border-top-color:var(--amber)}
+.card h3{font-size:22px}
+.card p{margin:0;color:var(--muted)}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse}
+caption{text-align:left;font-weight:bold;padding-bottom:8px}
+th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left}
+th{background:var(--ink);color:#fff}
+tbody tr:hover{background:var(--paper)}
+.conv{background:var(--paper);padding:22px;border:1px solid var(--line);border-radius:6px}
+.msg{font-weight:bold;min-height:24px}
+fieldset{border:1px solid var(--line);border-radius:6px;padding:20px;max-width:640px}
+legend{font-weight:bold;padding:0 8px}
+.chk{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.chk input{width:auto;margin:0}
+.chk label{margin:0;font-weight:normal}
+details{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 18px;margin-bottom:10px;max-width:800px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#c9d7df;padding:35px 20px}
+.foot{max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer h3{color:#fff;font-size:20px}
+footer p{margin:2px 0}
+@media (max-width:900px){.hero-in,.two{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:36px}}
+@media (max-width:600px){.cards,.row{grid-template-columns:1fr}.menu{gap:14px}}
+</style>
+</head>
+<body>
+<header>
+ <nav>
+  <a class="logo" href="#ana">Kür<span>Bank</span></a>
+  <div class="menu">
+   <a href="#xidmetler">Xidmətlər</a>
+   <a href="#kurslar">Valyuta</a>
+   <a href="#muraciet">Müraciət</a>
+   <a href="#faq">Suallar</a>
+   <a href="#elaqe">Əlaqə</a>
+  </div>
+ </nav>
+</header>
+
+<main id="ana">
+<div class="hero">
+ <div class="hero-in">
+  <div>
+   <h1>Krediti götürməzdən əvvəl aylıq ödənişi özünüz hesablayın</h1>
+   <p>Məbləği, müddəti və faizi dəyişin, aylıq ödəniş və ümumi artıq ödəniş dərhal göstərilir. Uyğun gələndə müraciət formasını doldurun.</p>
+   <a class="btn" href="#muraciet">Kredit üçün müraciət et</a>
+  </div>
+  <div class="calc">
+   <h2>Kredit kalkulyatoru</h2>
+   <label for="nov">Kredit növü</label>
+   <select id="nov">
+    <option value="14">İstehlak krediti – 14%</option>
+    <option value="9">İpoteka krediti – 9%</option>
+    <option value="12">Avtomobil krediti – 12%</option>
+   </select>
+   <label for="mebleg">Məbləğ (AZN)</label>
+   <input type="number" id="mebleg" value="10000" min="100" max="500000">
+   <div class="row">
+    <div><label for="muddet">Müddət (ay)</label>
+    <input type="number" id="muddet" value="24" min="1" max="360"></div>
+    <div><label for="faiz">İllik faiz (%)</label>
+    <input type="number" id="faiz" value="14" min="0" max="60" step="0.5"></div>
+   </div>
+   <div class="out">
+    <p>Aylıq ödəniş <span class="big" id="ay">–</span></p>
+    <p>Ümumi ödəniş <strong id="umumi">–</strong></p>
+    <p>Artıq ödəniş <strong id="artiq">–</strong></p>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section id="xidmetler">
+ <h2>Bank xidmətləri</h2>
+ <p class="sub">Gündəlik hesablardan biznes maliyyəsinə qədər ehtiyacınız olan xidmətlər bir yerdə.</p>
+ <div class="cards">
+  <article class="card"><h3>Bank kartları</h3><p>Debet və kredit kartları, kartdan karta köçürmə və məsafədən idarəetmə.</p></article>
+  <article class="card"><h3>Kreditlər</h3><p>İstehlak, ipoteka və avtomobil kreditləri sabit aylıq ödənişlə.</p></article>
+  <article class="card"><h3>Əmanətlər</h3><p>Müddətli və yığım əmanətləri, faizlər hər ay hesaba köçürülür.</p></article>
+  <article class="card"><h3>Pul köçürmələri</h3><p>Ölkə daxilində və xaricə köçürmələr, kommunal ödənişlər.</p></article>
+  <article class="card"><h3>Biznes xidmətləri</h3><p>Hesablaşma hesabı, əmək haqqı layihəsi və biznes krediti.</p></article>
+  <article class="card"><h3>Mobil bank</h3><p>Balans, əməliyyat tarixçəsi və ödənişlər telefondan əlçatandır.</p></article>
+ </div>
+</section>
+
+<div class="band">
+<section id="kurslar">
+ <h2>Valyuta məzənnələri</h2>
+ <p class="sub">Aşağıdakı məzənnələr nümunə üçündür. Real əməliyyatdan əvvəl filialda dəqiqləşdirin.</p>
+ <div class="two">
+  <table>
+   <caption>Bankın alış və satış məzənnəsi (AZN)</caption>
+   <thead><tr><th scope="col">Valyuta</th><th scope="col">Alış</th><th scope="col">Satış</th></tr></thead>
+   <tbody id="cedvel"></tbody>
+  </table>
+  <div class="conv">
+   <h3>Valyuta çeviricisi</h3>
+   <label for="cm">Məbləğ</label>
+   <input type="number" id="cm" value="100" min="0">
+   <label for="cv">Valyuta</label>
+   <select id="cv"></select>
+   <label for="ci">İstiqamət</label>
+   <select id="ci">
+    <option value="1">Valyuta → AZN</option>
+    <option value="2">AZN → valyuta</option>
+   </select>
+   <p class="msg" id="cn"></p>
+  </div>
+ </div>
+</section>
+</div>
+
+<section id="muraciet">
+ <h2>Onlayn müraciət</h2>
+ <p class="sub">Formanı doldurun, əməkdaşımız iş günü ərzində sizinlə əlaqə saxlayacaq.</p>
+ <fieldset>
+  <legend>Müraciət forması</legend>
+  <label for="ad">Ad və soyad</label>
+  <input type="text" id="ad" placeholder="Adınızı daxil edin" required>
+  <label for="email">Elektron poçt</label>
+  <input type="email" id="email" required>
+  <label for="tel">Telefon</label>
+  <input type="tel" id="tel" placeholder="+994 50 000 00 00" required>
+  <div class="row">
+   <div><label for="xid">Xidmət</label>
+   <select id="xid">
+    <option>Kredit</option><option>Bank kartı</option><option>Əmanət</option><option>Biznes xidmətləri</option>
+   </select></div>
+   <div><label for="mb">Məbləğ (AZN)</label>
+   <input type="number" id="mb" min="0" value="1000"></div>
+  </div>
+  <div class="chk"><input type="checkbox" id="raz"><label for="raz">Şəxsi məlumatlarımın işlənməsinə razıyam</label></div>
+  <button type="button" class="btn" id="gonder">Müraciəti göndər</button>
+  <p class="msg" id="mesaj"></p>
+ </fieldset>
+</section>
+
+<div class="band">
+<section id="faq">
+ <h2>Tez-tez verilən suallar</h2>
+ <details><summary>Kredit üçün hansı sənədlər lazımdır?</summary><p>Şəxsiyyət vəsiqəsi və gəlir haqqında məlumat. Ipoteka üçün əlavə olaraq əmlak sənədləri tələb olunur.</p></details>
+ <details><summary>Krediti vaxtından əvvəl bağlamaq olar?</summary><p>Bəli. Qalan əsas borcu ödəməklə krediti istənilən vaxt bağlaya bilərsiniz.</p></details>
+ <details><summary>Əmanətə faiz necə hesablanır?</summary><p>Faiz əmanətin məbləğinə və müddətinə görə hər ay hesablanır və hesabınıza əlavə edilir.</p></details>
+ <details><summary>Kartım itibsə nə etməliyəm?</summary><p>Dərhal qaynar xəttə zəng edin, kart bloklanacaq və yenisi buraxılacaq.</p></details>
+</section>
+</div>
+</main>
+
+<footer id="elaqe">
+ <div class="foot">
+  <div><h3>Kür Bank</h3><p>Bakı şəhəri, Nizami küçəsi 10</p><p>İş vaxtı: Bazar ertəsi – Cümə, 09:00–18:00</p></div>
+  <div><h3>Əlaqə</h3><p>Qaynar xətt: 1234</p><p><a href="mailto:info@example.com" style="color:#e0a526">info@example.com</a></p></div>
+ </div>
+ <p class="foot" style="margin-top:20px">&copy; <span id="il"></span> Kür Bank. Sayt tədris məqsədli nümunədir.</p>
+</footer>
+
+<script>
+function yuvarla(x) {
+  return Math.round(x * 100) / 100;
+}
+
+/* Kredit kalkulyatoru */
+function hesabla() {
+  let p = Number(document.getElementById("mebleg").value);
+  let n = Number(document.getElementById("muddet").value);
+  let il = Number(document.getElementById("faiz").value);
+  let ay = document.getElementById("ay");
+  if (p <= 0 || n <= 0 || il < 0) {
+    ay.textContent = "–";
+    document.getElementById("umumi").textContent = "Düzgün qiymət daxil edin";
+    document.getElementById("artiq").textContent = "";
+    return;
+  }
+  let r = il / 100 / 12;
+  let aylig;
+  if (r === 0) {
+    aylig = p / n;
+  } else {
+    aylig = p * r / (1 - Math.pow(1 + r, -n));
+  }
+  let umumi = aylig * n;
+  ay.textContent = yuvarla(aylig) + " AZN";
+  document.getElementById("umumi").textContent = yuvarla(umumi) + " AZN";
+  document.getElementById("artiq").textContent = yuvarla(umumi - p) + " AZN";
+}
+document.getElementById("nov").addEventListener("change", function () {
+  document.getElementById("faiz").value = document.getElementById("nov").value;
+  hesabla();
+});
+let sahe = ["mebleg", "muddet", "faiz"];
+for (let i = 0; i < sahe.length; i++) {
+  document.getElementById(sahe[i]).addEventListener("input", hesabla);
+}
+
+/* Valyuta */
+let kurslar = [
+  { kod: "USD", ad: "ABŞ dolları", alis: 1.69, satis: 1.71 },
+  { kod: "EUR", ad: "Avro", alis: 1.82, satis: 1.86 },
+  { kod: "TRY", ad: "Türk lirası", alis: 0.039, satis: 0.042 },
+  { kod: "RUB", ad: "Rusiya rublu", alis: 0.020, satis: 0.023 }
+];
+let sətir = "";
+let secim = "";
+for (let i = 0; i < kurslar.length; i++) {
+  sətir += "<tr><td>" + kurslar[i].kod + " – " + kurslar[i].ad + "</td><td>" +
+    kurslar[i].alis + "</td><td>" + kurslar[i].satis + "</td></tr>";
+  secim += "<option value=\"" + i + "\">" + kurslar[i].kod + "</option>";
+}
+document.getElementById("cedvel").innerHTML = sətir;
+document.getElementById("cv").innerHTML = secim;
+
+function cevir() {
+  let m = Number(document.getElementById("cm").value);
+  let k = kurslar[Number(document.getElementById("cv").value)];
+  let cn = document.getElementById("cn");
+  if (m < 0 || document.getElementById("cm").value === "") {
+    cn.textContent = "Məbləği düzgün daxil edin.";
+    return;
+  }
+  if (document.getElementById("ci").value === "1") {
+    cn.textContent = m + " " + k.kod + " = " + yuvarla(m * k.alis) + " AZN";
+  } else {
+    cn.textContent = m + " AZN = " + yuvarla(m / k.satis) + " " + k.kod;
+  }
+}
+let cs = ["cm", "cv", "ci"];
+for (let i = 0; i < cs.length; i++) {
+  document.getElementById(cs[i]).addEventListener("input", cevir);
+}
+
+/* Müraciət forması */
+document.getElementById("gonder").addEventListener("click", function () {
+  let ad = document.getElementById("ad").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let tel = document.getElementById("tel").value.trim();
+  let mesaj = document.getElementById("mesaj");
+  if (ad === "" || email === "" || tel === "") {
+    mesaj.textContent = "Ad, elektron poçt və telefon sahələrini doldurun.";
+  } else if (!email.includes("@")) {
+    mesaj.textContent = "Elektron poçt ünvanı düzgün deyil.";
+  } else if (!document.getElementById("raz").checked) {
+    mesaj.textContent = "Davam etmək üçün razılığı təsdiqləyin.";
+  } else {
+    mesaj.textContent = "Təşəkkür edirik, " + ad + ". " +
+      document.getElementById("xid").value + " müraciətiniz qəbul edildi.";
+  }
+});
+
+document.getElementById("il").textContent = new Date().getFullYear();
+hesabla();
+cevir();
+</script>
+</body>
+</html>
